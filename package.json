@@ -1,0 +1,29 @@
+{
+  "name": "quickicon",
+  "version": "1.0.0",
+  "description": "Generate app icon assets for Tauri v2 and Electron from a single 1024x1024 PNG.",
+  "license": "MIT",
+  "type": "commonjs",
+  "main": "bin/quickicon.js",
+  "bin": {
+    "quickicon": "bin/quickicon.js",
+    "qi": "bin/quickicon.js"
+  },
+  "scripts": {
+    "quickicon": "node bin/quickicon.js",
+    "qi": "node bin/quickicon.js"
+  },
+  "keywords": [
+    "icon",
+    "tauri",
+    "electron",
+    "cli"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "png-to-ico": "^2.1.8",
+    "sharp": "^0.33.5"
+  }
+}
